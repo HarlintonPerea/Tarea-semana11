@@ -1,0 +1,36 @@
+Modelo de datos simple - Plataforma comunitaria
+
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha
+
+Propósito:
+Guardar las causas comunitarias registradas por los ciudadanos, con la información necesaria para que sean visibles y comprensibles dentro de la plataforma.
+
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- usuario
+- fecha
+
+Propósito:
+Registrar los apoyos que recibe cada causa, permitiendo llevar el conteo de respaldos y hacer seguimiento a la participación ciudadana en cada solicitud.
+
+
+Entidad: Usuario
+
+Campos principales:
+- id
+- nombre
+- correo
+- contrasena (encriptada)
+
+Propósito:
+Identificar a las personas que interactúan con la plataforma, permitiendo controlar el acceso a funciones como crear causas o apoyar causas existentes.

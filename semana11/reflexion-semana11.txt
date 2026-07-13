@@ -1,0 +1,9 @@
+Reflexión final - Semana 11
+
+Una plataforma tecnológica que promueve la participación ciudadana debe tener base de datos porque necesita almacenar de forma organizada las causas comunitarias y los apoyos que reciben, permitiendo consultarlos y actualizarlos de manera confiable a lo largo del tiempo.
+
+La autenticación de usuarios es igual de importante, ya que permite identificar quién crea una causa o quién apoya una solicitud, evitando accesos no controlados y garantizando que las acciones dentro del sistema puedan atribuirse a una persona real.
+
+Además, la protección de la información es fundamental porque una plataforma comunitaria maneja datos que pueden ser sensibles, como nombres o registros de participación. Sin medidas de seguridad adecuadas, se pondría en riesgo la privacidad de los ciudadanos y la confianza en el sistema.
+
+En conjunto, base de datos, autenticación y protección de información son pilares que garantizan que una herramienta digital pueda fortalecer la exigibilidad democrática de manera segura, ordenada y responsable.

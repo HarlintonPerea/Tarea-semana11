@@ -1,0 +1,9 @@
+Interfaz básica - Petición en 3 Clics
+
+La interfaz tendría una sección para crear una nueva causa comunitaria, con un formulario que incluya título, descripción y fecha.
+
+También tendría una vista de causas disponibles, donde los usuarios puedan leer las causas registradas por la comunidad, ordenadas por fecha o por número de apoyos.
+
+Cada causa mostraría un botón de "Apoyar" para que los ciudadanos registren su respaldo, junto con un contador de apoyos que se actualice automáticamente y muestre cuántas personas la han apoyado.
+
+La interfaz debe ser clara, sencilla y fácil de usar incluso para personas sin experiencia técnica, y no debe mostrar información privada de los usuarios, como sus datos de contacto o credenciales.

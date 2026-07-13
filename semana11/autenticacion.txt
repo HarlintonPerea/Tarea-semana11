@@ -1,0 +1,9 @@
+Autenticación en la plataforma comunitaria
+
+El login permite identificar a un usuario antes de darle acceso a ciertas funciones del sistema, verificando que la persona es quien dice ser mediante un correo y una contraseña.
+
+Algunas rutas deben estar protegidas porque pueden contener información privada, registros internos o acciones administrativas que no deberían estar disponibles para cualquier persona, como crear, editar o eliminar causas.
+
+Sin autenticación, cualquier usuario podría manipular la información del sistema sin control, lo que afectaría la confianza y la seguridad de la comunidad que usa la plataforma.
+
+No se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, tokens, claves de API ni datos sensibles de la comunidad. Toda contraseña debe almacenarse de forma encriptada, nunca en texto plano.
